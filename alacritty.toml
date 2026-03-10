@@ -1,0 +1,19 @@
+[font]
+size = 20
+normal = { family = "Agave Nerd Font Mono", style = "Bold"}
+offset = { y = 10 }
+
+[window]
+padding = { x = 10, y = 10 }
+
+
+[general]
+import = [
+  "~/.config/alacritty/themes/themes/breeze.toml"
+]
+
+[keyboard]
+bindings = [
+  { key = "Right", mods = "Command", action = "SelectNextTab"},
+  { key = "Left", mods = "Command", action = "SelectPreviousTab"},
+]
